@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đọc truyện tiếng Anh — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('stories')}"></div>
+	<main class="container">
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">READING CORNER</p>
+				<h1 class="page-title">Đọc truyện tiếng Anh</h1>
+				<p class="page-subtitle">Luyện đọc hiểu qua những câu chuyện
+					ngắn, gần gũi — có minh hoạ, có bản dịch tham khảo và tính năng đọc
+					to bằng giọng máy.</p>
+			</div>
+		</div>
+
+		<div id="story-grid" class="story-grid">
+			<div class="card loading-inline">Đang tải truyện...</div>
+		</div>
+
+		<!-- Modal đọc truyện chi tiết -->
+		<div id="story-reader" class="story-reader" style="display: none">
+			<div class="story-reader__backdrop" id="story-reader-backdrop"></div>
+			<div class="story-reader__panel">
+				<button class="story-reader__close" id="story-reader-close"
+					aria-label="Đóng">×</button>
+				<div id="story-reader-body"></div>
+			</div>
+		</div>
+	</main>
+	<!-- ==================== PHẦN CHÂN TRANG (FOOTER) ==================== -->
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+	<script src="js/stories.js"></script>
+</body>
+</html>

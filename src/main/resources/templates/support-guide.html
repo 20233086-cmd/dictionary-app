@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hướng dẫn sử dụng — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('')}"></div>
+	<main class="container support-page">
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">HỖ TRỢ</p>
+				<h1 class="page-title">Hướng dẫn sử dụng Dictly</h1>
+				<p class="page-subtitle">Tổng hợp nhanh cách dùng từng tính năng
+					để bạn học tiếng Anh hiệu quả nhất ngay từ hôm nay.</p>
+			</div>
+		</div>
+
+		<div class="guide-grid">
+			<div class="card guide-card animate-in delay-1">
+				<span class="guide-card__icon">🔎</span>
+				<h3>Tra từ điển</h3>
+				<p>Gõ từ tiếng Anh (hoặc nghĩa tiếng Việt) vào ô tìm kiếm ở
+					trang chủ. Kết quả hiển thị phiên âm, loại từ, nghĩa, ví dụ và từ
+					đồng nghĩa. Nhấn biểu tượng loa để nghe phát âm, hoặc dấu ★ để lưu
+					vào Yêu thích.</p>
+			</div>
+			<div class="card guide-card animate-in delay-1">
+				<span class="guide-card__icon">📚</span>
+				<h3>Học theo chủ đề</h3>
+				<p>
+					Vào mục <strong>Chủ đề</strong>, chọn một lĩnh vực (Công nghệ, Du
+					lịch, Công việc...) để xem trọn bộ từ vựng liên quan. Từ đã yêu
+					thích sẽ có huy hiệu ⭐ để dễ nhận biết.
+				</p>
+			</div>
+			<div class="card guide-card animate-in delay-2">
+				<span class="guide-card__icon">🗺️</span>
+				<h3>Lộ trình học tập</h3>
+				<p>
+					Trang <strong>Lộ trình</strong> tổng hợp việc nên làm mỗi ngày: ôn
+					thẻ đến hạn, học chủ đề mới, làm Quiz... kèm cấp độ, XP, chuỗi ngày
+					học (streak) và lời khuyên riêng từ AI.
+				</p>
+			</div>
+			<div class="card guide-card animate-in delay-2">
+				<span class="guide-card__icon">🧠</span>
+				<h3>Ôn tập Flashcard</h3>
+				<p>Hệ thống dùng thuật toán lặp lại ngắt quãng (giống Anki): thẻ
+					bạn nhớ tốt sẽ xuất hiện lại muộn hơn, thẻ nhớ kém sẽ quay lại sớm
+					hơn. Chỉ cần ôn đều mỗi ngày là đủ.</p>
+			</div>
+			<div class="card guide-card animate-in delay-3">
+				<span class="guide-card__icon">🎯</span>
+				<h3>Quiz kiểm tra</h3>
+				<p>Làm bài trắc nghiệm nhanh để kiểm tra lại kiến thức đã học.
+					Kết quả được lưu vào lịch sử để tính chuỗi ngày học và độ chính xác
+					trung bình của bạn.</p>
+			</div>
+			<div class="card guide-card animate-in delay-3">
+				<span class="guide-card__icon">🧩</span>
+				<h3>Luyện tập &amp; Trò chơi</h3>
+				<p>
+					Vào mục <strong>Luyện tập</strong> để chơi trò Ghép chữ (nối từ với
+					nghĩa) hoặc Luyện phát âm — nói theo câu mẫu và nhận điểm phát âm
+					được chấm tự động ngay trên trình duyệt.
+				</p>
+			</div>
+			<div class="card guide-card animate-in delay-1">
+				<span class="guide-card__icon">📖</span>
+				<h3>Đọc truyện tiếng Anh</h3>
+				<p>
+					Mục <strong>Đọc truyện</strong> có các câu chuyện ngắn theo từng
+					trình độ. Bạn có thể bấm "Đọc to truyện" để nghe phát âm chuẩn,
+					hoặc bật bản dịch tiếng Việt khi cần.
+				</p>
+			</div>
+			<div class="card guide-card animate-in delay-2">
+				<span class="guide-card__icon">✦</span>
+				<h3>AI Tutor</h3>
+				<p>Trò chuyện với AI để hỏi ngữ pháp, luyện hội thoại hoặc nhờ
+					sửa câu tiếng Anh. AI trả lời dựa trên ngữ cảnh học tập của riêng
+					bạn.</p>
+			</div>
+		</div>
+
+		<div class="card guide-tip animate-in delay-3">
+			💡 <strong>Mẹo nhỏ:</strong> hãy ghé trang <a href="roadmap.html">Lộ
+				trình học tập</a> mỗi ngày — đây là nơi tổng hợp mọi việc bạn nên làm để
+			duy trì thói quen học đều đặn và hiệu quả nhất.
+		</div>
+	</main>
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+</body>
+</html>

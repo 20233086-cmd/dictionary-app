@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lộ trình học tập — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('roadmap')}"></div>
+
+	<main class="container roadmap-page">
+
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">LỘ TRÌNH CÁ NHÂN HOÁ</p>
+				<h1 class="page-title">Lộ trình học tập của bạn</h1>
+				<p class="page-subtitle">Một kế hoạch học rõ ràng mỗi ngày, theo
+					dõi chuỗi ngày học và cấp độ để bạn học tiếng Anh hiệu quả và bền
+					vững hơn.</p>
+			</div>
+			<a href="ai.html" class="btn btn--primary">✦ Hỏi AI Tutor lộ
+				trình</a>
+		</div>
+
+		<!-- Cấp độ + streak + XP -->
+		<section class="roadmap-status-grid" id="roadmap-status-grid">
+			<div class="card level-card animate-in delay-1">
+				<div class="level-ring" id="level-ring">
+					<svg viewBox="0 0 120 120">
+						<circle class="level-ring__track" cx="60" cy="60" r="52"></circle>
+						<circle class="level-ring__fill" id="level-ring-fill" cx="60"
+							cy="60" r="52"></circle>
+					</svg>
+					<div class="level-ring__label">
+						<strong id="level-number">1</strong> <small>CẤP ĐỘ</small>
+					</div>
+				</div>
+				<div class="level-card__info">
+					<p class="side-card__label">KINH NGHIỆM</p>
+					<h2 id="xp-text">0 XP</h2>
+					<p class="level-card__hint" id="xp-next-hint">Học và ôn tập để
+						lên cấp.</p>
+				</div>
+			</div>
+
+			<div class="card streak-card animate-in delay-2">
+				<p class="side-card__label">CHUỖI NGÀY HỌC</p>
+				<div class="streak-flame">
+					<span id="streak-emoji">🔥</span> <strong id="streak-number">0</strong>
+					<span>ngày</span>
+				</div>
+				<p class="level-card__hint" id="streak-hint">Làm ít nhất 1 Quiz
+					mỗi ngày để duy trì chuỗi.</p>
+			</div>
+
+			<div class="card today-card animate-in delay-3">
+				<p class="side-card__label">HÔM NAY</p>
+				<h2 id="today-progress-text">0 / 4 việc</h2>
+				<div class="flashcard-progress-bar">
+					<div class="flashcard-progress-bar__fill" id="today-progress-fill"
+						style="width: 0%"></div>
+				</div>
+				<p class="level-card__hint">Hoàn thành các bước bên dưới để giữ
+					phong độ học tập.</p>
+			</div>
+		</section>
+
+		<!-- Checklist các bước hôm nay -->
+		<section class="card dashboard-card animate-in delay-2">
+			<div class="section-heading">
+				<div>
+					<p class="side-card__label">KẾ HOẠCH HÔM NAY</p>
+					<h2>4 bước học hiệu quả</h2>
+				</div>
+				<button class="btn btn--ghost btn--sm" id="btn-reset-today">↻
+					Đặt lại</button>
+			</div>
+			<div class="roadmap-steps" id="roadmap-steps"></div>
+		</section>
+
+		<!-- Lộ trình tuần -->
+		<section class="card dashboard-card animate-in delay-3">
+			<div class="section-heading">
+				<div>
+					<p class="side-card__label">TUẦN NÀY</p>
+					<h2>Lịch học 7 ngày</h2>
+				</div>
+			</div>
+			<div class="week-track" id="week-track"></div>
+		</section>
+
+		<!-- Gợi ý tiếp theo -->
+		<section class="roadmap-suggest-grid" id="roadmap-suggest-grid"></section>
+
+		<!-- Lời khuyên từ AI -->
+		<section class="card ai-tip-card animate-in delay-3">
+			<div class="section-heading">
+				<div>
+					<p class="side-card__label">AI ĐỒNG HÀNH</p>
+					<h2>✦ Lời khuyên hôm nay từ AI</h2>
+				</div>
+				<button class="btn btn--ghost btn--sm" id="btn-refresh-tip">↻
+					Gợi ý mới</button>
+			</div>
+			<div id="ai-tip-body" class="ai-tip-body">
+				<div class="ai-tip-skeleton">
+					<span></span><span></span><span></span>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<!-- ==================== PHẦN CHÂN TRANG (FOOTER) ==================== -->
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+	<script src="js/roadmap.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Điều khoản dịch vụ — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('')}"></div>
+	<main class="container support-page">
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">HỖ TRỢ</p>
+				<h1 class="page-title">Điều khoản dịch vụ</h1>
+				<p class="page-subtitle">Vui lòng đọc kỹ trước khi sử dụng
+					Dictly.</p>
+			</div>
+		</div>
+
+		<div class="card legal-doc animate-in delay-1">
+			<h2>1. Chấp nhận điều khoản</h2>
+			<p>Bằng việc tạo tài khoản và sử dụng Dictly, bạn đồng ý tuân thủ
+				các điều khoản được nêu trong trang này cùng với Chính sách bảo mật
+				của chúng tôi.</p>
+
+			<h2>2. Tài khoản người dùng</h2>
+			<p>Bạn chịu trách nhiệm bảo mật thông tin đăng nhập của mình và
+				mọi hoạt động diễn ra dưới tài khoản đó. Vui lòng thông báo ngay cho
+				chúng tôi nếu phát hiện truy cập trái phép.</p>
+
+			<h2>3. Sử dụng hợp lệ</h2>
+			<p>Bạn không được sử dụng Dictly để: tải lên nội dung vi phạm
+				pháp luật, spam hệ thống Quiz/AI Tutor, cố gắng truy cập trái phép
+				vào các trang quản trị, hoặc khai thác lỗ hổng bảo mật của hệ thống.</p>
+
+			<h2>4. Tính năng AI</h2>
+			<p>AI Tutor và các gợi ý học tập được tạo tự động bởi mô hình
+				ngôn ngữ lớn, có thể đôi khi chưa chính xác tuyệt đối. Nội dung AI
+				cung cấp mang tính hỗ trợ học tập, không thay thế lời khuyên chuyên
+				môn từ giáo viên hoặc chuyên gia ngôn ngữ.</p>
+
+			<h2>5. Sở hữu nội dung</h2>
+			<p>Nội dung từ vựng, truyện đọc và tài liệu học tập trên Dictly
+				thuộc quyền sở hữu của nền tảng hoặc được cấp phép sử dụng hợp lệ.
+				Bạn không được sao chép, phân phối lại với mục đích thương mại nếu
+				không có sự đồng ý bằng văn bản.</p>
+
+			<h2>6. Giới hạn trách nhiệm</h2>
+			<p>Dictly được cung cấp "nguyên trạng". Chúng tôi nỗ lực đảm bảo
+				dịch vụ hoạt động ổn định nhưng không cam kết không có gián đoạn
+				hoặc lỗi kỹ thuật trong mọi trường hợp.</p>
+
+			<h2>7. Thay đổi điều khoản</h2>
+			<p>Chúng tôi có thể cập nhật các điều khoản này theo thời gian.
+				Việc tiếp tục sử dụng Dictly sau khi thay đổi được đăng tải đồng
+				nghĩa với việc bạn chấp nhận các điều khoản mới.</p>
+
+			<h2>8. Liên hệ</h2>
+			<p>Mọi thắc mắc về điều khoản dịch vụ, vui lòng liên hệ qua thông
+				tin ở cuối trang.</p>
+		</div>
+	</main>
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+</body>
+</html>

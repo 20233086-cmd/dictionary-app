@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luyện tập &amp; Trò chơi — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('practice')}"></div>
+	<main class="container">
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">HỌC MÀ CHƠI — CHƠI MÀ HỌC</p>
+				<h1 class="page-title">Luyện tập &amp; Trò chơi</h1>
+				<p class="page-subtitle">Hai cách luyện tập thú vị: ghép từ với
+					nghĩa để ghi nhớ nhanh, và luyện phát âm với AI để nói chuẩn hơn
+					mỗi ngày.</p>
+			</div>
+		</div>
+
+		<div class="practice-tabs" id="practice-tabs">
+			<button class="practice-tab is-active" data-tab="match">🧩
+				Ghép chữ</button>
+			<button class="practice-tab" data-tab="speak">🎙️ Luyện phát
+				âm</button>
+		</div>
+
+		<!-- ============ TAB: GHÉP CHỮ ============ -->
+		<section class="card practice-panel" id="panel-match">
+			<div class="section-heading">
+				<div>
+					<p class="side-card__label">TRÒ CHƠI GHÉP CHỮ</p>
+					<h2>Nối từ tiếng Anh với nghĩa tiếng Việt</h2>
+				</div>
+				<div class="match-toolbar">
+					<select id="match-topic-select"></select>
+					<button class="btn btn--primary btn--sm" id="btn-new-match">🔀
+						Ván mới</button>
+				</div>
+			</div>
+			<div class="match-stats">
+				<span id="match-timer">⏱ 0s</span> <span id="match-score">✅ 0
+					/ 0</span>
+			</div>
+			<div class="match-board" id="match-board">
+				<div class="loading-inline">Đang tải từ vựng...</div>
+			</div>
+			<div id="match-win" class="match-win" style="display: none">
+				🎉 Xuất sắc! Bạn đã ghép xong tất cả trong <strong
+					id="match-win-time"></strong>.
+			</div>
+		</section>
+
+		<!-- ============ TAB: LUYỆN PHÁT ÂM ============ -->
+		<section class="card practice-panel" id="panel-speak"
+			style="display: none">
+			<div class="section-heading">
+				<div>
+					<p class="side-card__label">LUYỆN PHÁT ÂM CÙNG AI</p>
+					<h2>Nói theo và nhận điểm phát âm</h2>
+				</div>
+				<button class="btn btn--ghost btn--sm" id="btn-new-speak-word">🔀
+					Từ khác</button>
+			</div>
+
+			<div class="speak-target" id="speak-target">
+				<span class="speak-target__word" id="speak-word">...</span>
+				<button class="icon-btn" id="btn-listen-target"
+					title="Nghe phát âm mẫu">🔊</button>
+			</div>
+			<p class="speak-hint" id="speak-hint">Nhấn micro và đọc to từ/câu
+				ở trên.</p>
+
+			<div class="speak-controls">
+				<button class="btn btn--primary" id="btn-mic">🎙️ Bắt đầu
+					nói</button>
+			</div>
+
+			<div id="speak-result" class="speak-result" style="display: none">
+				<div class="speak-result__score">
+					<div class="score-ring" id="speak-score-ring">
+						<svg viewBox="0 0 100 100">
+							<circle class="score-ring__track" cx="50" cy="50" r="42"></circle>
+							<circle class="score-ring__fill" id="speak-score-fill" cx="50"
+								cy="50" r="42"></circle>
+						</svg>
+						<strong id="speak-score-number">0%</strong>
+					</div>
+					<div>
+						<p class="speak-result__label" id="speak-result-label">Kết quả</p>
+						<p class="speak-result__heard">
+							Bạn nói: “<span id="speak-heard-text"></span>”
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<p class="speak-support-note" id="speak-support-note"></p>
+		</section>
+	</main>
+	<!-- ==================== PHẦN CHÂN TRANG (FOOTER) ==================== -->
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+	<script src="js/practice.js"></script>
+</body>
+</html>

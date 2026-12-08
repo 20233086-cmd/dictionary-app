@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách bảo mật — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('')}"></div>
+	<main class="container support-page">
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">HỖ TRỢ</p>
+				<h1 class="page-title">Chính sách bảo mật</h1>
+				<p class="page-subtitle">Cập nhật lần cuối: 2026. Áp dụng cho
+					toàn bộ người dùng nền tảng Dictly.</p>
+			</div>
+		</div>
+
+		<div class="card legal-doc animate-in delay-1">
+			<h2>1. Thông tin chúng tôi thu thập</h2>
+			<p>Khi bạn đăng ký tài khoản, chúng tôi thu thập họ tên, tên đăng
+				nhập, email và mật khẩu (được mã hoá, không lưu ở dạng văn bản thô).
+				Trong quá trình sử dụng, hệ thống ghi nhận lịch sử tra từ, từ yêu
+				thích, tiến độ flashcard, kết quả Quiz và các cuộc trò chuyện với AI
+				Tutor để cá nhân hoá trải nghiệm học tập.</p>
+
+			<h2>2. Mục đích sử dụng dữ liệu</h2>
+			<p>Dữ liệu được dùng để: hiển thị Lộ trình học tập cá nhân hoá,
+				tính điểm kinh nghiệm (XP) và chuỗi ngày học, gợi ý chủ đề phù hợp,
+				và cải thiện chất lượng gợi ý từ AI Tutor. Chúng tôi không bán dữ
+				liệu người dùng cho bên thứ ba.</p>
+
+			<h2>3. Lưu trữ cục bộ trên trình duyệt</h2>
+			<p>
+				Một số tuỳ chọn cá nhân (như trạng thái checklist trong trang Lộ
+				trình học tập) được lưu bằng
+				<code>localStorage</code>
+				trên chính trình duyệt của bạn và không được gửi lên máy chủ.
+			</p>
+
+			<h2>4. Dịch vụ bên thứ ba</h2>
+			<p>Tính năng AI Tutor và các gợi ý học tập sử dụng mô hình ngôn
+				ngữ của Google Gemini. Nội dung bạn gửi trong khung chat AI có thể
+				được truyền tới dịch vụ này để xử lý và trả lời. Vui lòng tránh chia
+				sẻ thông tin cá nhân nhạy cảm trong khung chat AI.</p>
+
+			<h2>5. Quyền của bạn</h2>
+			<p>Bạn có thể yêu cầu chỉnh sửa hoặc xoá tài khoản và dữ liệu
+				liên quan bất kỳ lúc nào bằng cách liên hệ đội ngũ hỗ trợ qua thông
+				tin ở cuối trang.</p>
+
+			<h2>6. Bảo mật</h2>
+			<p>Việc xác thực đăng nhập sử dụng JSON Web Token (JWT) và mật
+				khẩu được mã hoá bằng thuật toán băm một chiều trước khi lưu trữ.
+				Chúng tôi khuyến khích bạn sử dụng mật khẩu đủ mạnh và không dùng
+				chung cho nhiều dịch vụ.</p>
+
+			<h2>7. Thay đổi chính sách</h2>
+			<p>Chính sách này có thể được cập nhật theo thời gian. Phiên bản
+				mới nhất sẽ luôn được đăng tại trang này.</p>
+		</div>
+	</main>
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+</body>
+</html>

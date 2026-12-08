@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Câu hỏi thường gặp — Dictly</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+	<div th:replace="~{fragments/nav :: nav('')}"></div>
+	<main class="container support-page">
+		<div class="dashboard-hero animate-in">
+			<div>
+				<p class="hero__eyebrow">HỖ TRỢ</p>
+				<h1 class="page-title">Câu hỏi thường gặp</h1>
+				<p class="page-subtitle">Giải đáp nhanh những thắc mắc phổ biến
+					nhất về Dictly.</p>
+			</div>
+		</div>
+
+		<div class="card faq-list animate-in delay-1">
+			<details class="faq-item" open>
+				<summary>Dictly có miễn phí không?</summary>
+				<p>Có. Toàn bộ tính năng tra từ, học theo chủ đề, flashcard,
+					quiz, lộ trình học tập, đọc truyện và luyện tập hiện đều miễn phí
+					sử dụng.</p>
+			</details>
+			<details class="faq-item">
+				<summary>Flashcard hoạt động theo cơ chế nào?</summary>
+				<p>Dictly dùng thuật toán lặp lại ngắt quãng (spaced repetition)
+					tương tự Anki: khi bạn đánh giá một thẻ là "nhớ tốt", thẻ đó sẽ
+					xuất hiện lại sau một khoảng thời gian dài hơn; nếu bạn đánh giá
+					"nhớ kém", thẻ sẽ quay lại sớm hơn để bạn ôn lại.</p>
+			</details>
+			<details class="faq-item">
+				<summary>Chuỗi ngày học (streak) được tính như thế nào?</summary>
+				<p>Streak đếm số ngày liên tiếp bạn hoàn thành ít nhất một bài
+					Quiz. Nếu bỏ lỡ một ngày, chuỗi sẽ được tính lại từ đầu, vì vậy hãy
+					cố gắng duy trì thói quen làm Quiz mỗi ngày.</p>
+			</details>
+			<details class="faq-item">
+				<summary>Tính năng Luyện phát âm có chính xác không?</summary>
+				<p>Tính năng này dùng công nghệ nhận diện giọng nói có sẵn trên
+					trình duyệt (hoạt động tốt nhất trên Google Chrome). Điểm số là ước
+					lượng mức độ giống với câu mẫu, mang tính tham khảo để luyện tập,
+					không thay thế đánh giá của giáo viên chuyên môn.</p>
+			</details>
+			<details class="faq-item">
+				<summary>Vì sao Admin không thấy Chatbot và AI Tutor?</summary>
+				<p>Tài khoản Quản trị viên (Admin) dùng một trợ lý AI riêng ("AI
+					Admin Assistant") để phân tích số liệu hệ thống, nên Chatbot và AI
+					Tutor dành cho người học được ẩn đi để tránh trùng lặp chức năng.</p>
+			</details>
+			<details class="faq-item">
+				<summary>Dữ liệu của tôi có được lưu an toàn không?</summary>
+				<p>
+					Có. Mật khẩu được mã hoá trước khi lưu vào cơ sở dữ liệu và việc
+					đăng nhập sử dụng JWT (JSON Web Token). Xem thêm tại trang <a
+						href="support-privacy.html">Chính sách bảo mật</a>.
+				</p>
+			</details>
+			<details class="faq-item">
+				<summary>Tôi có thể dùng Dictly trên điện thoại không?</summary>
+				<p>Có, giao diện được thiết kế tương thích với cả máy tính và
+					điện thoại. Riêng tính năng Luyện phát âm cần trình duyệt hỗ trợ
+					micro và nhận diện giọng nói.</p>
+			</details>
+			<details class="faq-item">
+				<summary>Tôi quên mật khẩu thì phải làm sao?</summary>
+				<p>Hiện tại tính năng khôi phục mật khẩu tự động đang được phát
+					triển. Trong lúc chờ, vui lòng liên hệ đội ngũ hỗ trợ qua email ở
+					cuối trang để được trợ giúp.</p>
+			</details>
+		</div>
+	</main>
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	<script src="js/config.js"></script>
+	<script src="js/api.js"></script>
+	<script src="js/notify.js"></script>
+	<script src="js/header.js"></script>
+</body>
+</html>

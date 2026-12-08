@@ -1,0 +1,46 @@
+<!--/*
+  Fragment thanh điều hướng dùng chung cho toàn bộ trang.
+  Tham số "active": tên trang hiện tại (home, dashboard, topics, roadmap, flashcards,
+  quiz, favorites, history, admin, admin-ai) — dùng để tô sáng link tương ứng ngay
+  từ phía server, tránh phải lặp lại toàn bộ khối <nav> ở 13 file HTML như trước đây.
+*/-->
+<nav class="nav" th:fragment="nav(active)">
+	<div class="nav__inner">
+		<a href="index.html" class="nav__brand"><span
+			class="nav__brand-mark">D</span> Dictly</a>
+		<div class="nav__links">
+			<a href="index.html" data-nav-link="home" class="nav__link"
+				th:classappend="${active == 'home'} ? ' nav__link--active'">Tra
+				từ</a> <a href="dashboard.html" data-nav-link="dashboard"
+				class="nav__link"
+				th:classappend="${active == 'dashboard'} ? ' nav__link--active'">Học
+				tập</a> <a href="topics.html" data-nav-link="topics" class="nav__link"
+				th:classappend="${active == 'topics'} ? ' nav__link--active'">Chủ
+				đề</a> <a href="roadmap.html" data-nav-link="roadmap" class="nav__link"
+				th:classappend="${active == 'roadmap'} ? ' nav__link--active'">Lộ
+				trình</a> <a href="flashcards.html" data-nav-link="flashcards"
+				class="nav__link"
+				th:classappend="${active == 'flashcards'} ? ' nav__link--active'">Ôn
+				tập</a> <a href="practice.html" data-nav-link="practice"
+				class="nav__link"
+				th:classappend="${active == 'practice'} ? ' nav__link--active'">Luyện
+				tập</a> <a href="stories.html" data-nav-link="stories" class="nav__link"
+				th:classappend="${active == 'stories'} ? ' nav__link--active'">Đọc
+				truyện</a> <a href="quiz.html" data-nav-link="quiz" class="nav__link"
+				th:classappend="${active == 'quiz'} ? ' nav__link--active'">Quiz</a>
+			<a href="favorites.html" data-nav-link="favorites" class="nav__link"
+				th:classappend="${active == 'favorites'} ? ' nav__link--active'">Yêu
+				thích</a> <a href="history.html" data-nav-link="history"
+				class="nav__link"
+				th:classappend="${active == 'history'} ? ' nav__link--active'">Lịch
+				sử</a> <a href="admin.html" id="nav-admin-link" data-nav-link="admin"
+				class="nav__link" style="display: none"
+				th:classappend="${active == 'admin'} ? ' nav__link--active'">Quản
+				trị</a> <a href="admin-ai.html" id="nav-admin-ai-link"
+				data-nav-link="admin-ai" class="nav__link" style="display: none"
+				th:classappend="${active == 'admin-ai'} ? ' nav__link--active'">AI
+				Admin</a>
+		</div>
+		<div class="nav__auth" id="nav-auth-slot"></div>
+	</div>
+</nav>
