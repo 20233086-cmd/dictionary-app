@@ -1,4 +1,4 @@
-# Dictly — Từ điển Anh - Việt tích hợp Chatbot AI
+# Dictly — Từ điển Anh - Việt tích hợp Chatbot AI (Đã ngừng phát triển)
 
 Ứng dụng web quản lý & tra cứu từ điển Anh - Việt xây dựng bằng **Spring Boot** (backend REST API)
 và **HTML/CSS/JS thuần** (frontend riêng biệt), tích hợp **chatbot AI thật** (Google Gemini — miễn phí)
